@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="36.898" height="24.431" viewBox="0 0 36.898 24.431">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.439" y1="0.245" x2="0.587" y2="0.867" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e52d27"/>
+      <stop offset="1" stop-color="#b31217"/>
+    </linearGradient>
+  </defs>
+  <g id="youtube" transform="translate(-22.939 -32.322)">
+    <path id="Path_5364" data-name="Path 5364" d="M116.787,170.228c-4.805-.154-8.524-.241-12.239-.41a13.627,13.627,0,0,1-3.374-.531,4.6,4.6,0,0,1-3.4-3.979,57.465,57.465,0,0,1-.293-11.856c.065-1.087.274-2.165.395-3.249.234-2.11,2.423-3.658,4.493-3.887a121.011,121.011,0,0,1,14.442-.5c3.283.03,6.565.147,9.845.271a21.191,21.191,0,0,1,3.066.355,4.479,4.479,0,0,1,3.9,3.867A39.571,39.571,0,0,1,134.18,159c-.084,2.2-.322,4.4-.561,6.592a4.683,4.683,0,0,1-4.441,3.977C124.692,169.851,120.2,170.051,116.787,170.228Zm0,0" transform="translate(-74.378 -113.475)" fill="url(#linear-gradient)"/>
+    <path id="Path_5365" data-name="Path 5365" d="M225.8,217.438l9.245-5.412-9.245-5.416Zm0,0" transform="translate(-187.923 -167.547)" fill="#fff"/>
+  </g>
+</svg>

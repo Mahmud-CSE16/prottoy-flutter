@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26.854" height="26.807" viewBox="0 0 26.854 26.807">
+  <g id="giftbox_1_" data-name="giftbox (1)" transform="translate(0 -0.448)">
+    <g id="Group_400" data-name="Group 400" transform="translate(0 0.448)">
+      <g id="Group_399" data-name="Group 399" transform="translate(0 0)">
+        <path id="Path_2677" data-name="Path 2677" d="M25.1,5.655H23.147a3.11,3.11,0,0,0,.476-1.35,3.476,3.476,0,0,0-5.79-2.949L15.365,3.592a2.623,2.623,0,0,0-3.88,0L9.014,1.355a3.477,3.477,0,0,0-5.79,2.95A3.11,3.11,0,0,0,3.7,5.655H1.751A1.751,1.751,0,0,0,0,7.406v2.627a.876.876,0,0,0,.876.876h25.1a.876.876,0,0,0,.876-.876V7.406A1.751,1.751,0,0,0,25.1,5.655ZM10.8,5.363v.292H6.68a1.724,1.724,0,0,1-.727-3.288,1.685,1.685,0,0,1,1.886.286L10.8,5.337C10.8,5.346,10.8,5.354,10.8,5.363ZM21.886,4.072a1.774,1.774,0,0,1-1.8,1.583H16.054V5.363c0-.01,0-.021,0-.031l2.916-2.643a1.751,1.751,0,0,1,1.657-.423A1.7,1.7,0,0,1,21.886,4.072Z" transform="translate(0 -0.448)" fill="#fff"/>
+      </g>
+    </g>
+    <g id="Group_402" data-name="Group 402" transform="translate(1.751 12.66)">
+      <g id="Group_401" data-name="Group 401">
+        <path id="Path_2678" data-name="Path 2678" d="M33.391,233.291v12.843a1.751,1.751,0,0,0,1.751,1.751h8.173V233.291Z" transform="translate(-33.391 -233.291)" fill="#fff"/>
+      </g>
+    </g>
+    <g id="Group_404" data-name="Group 404" transform="translate(15.178 12.66)">
+      <g id="Group_403" data-name="Group 403">
+        <path id="Path_2679" data-name="Path 2679" d="M289.391,233.291v14.594h8.173a1.751,1.751,0,0,0,1.751-1.751V233.291Z" transform="translate(-289.391 -233.291)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

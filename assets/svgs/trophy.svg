@@ -1,0 +1,12 @@
+<svg id="trophy_1_" data-name="trophy (1)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="21.481" height="21.481" viewBox="0 0 21.481 21.481">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1.085" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#aed6f7"/>
+      <stop offset="0.493" stop-color="#459ece"/>
+      <stop offset="1" stop-color="#1985dd"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_951" data-name="Group 951">
+    <path id="Path_3477" data-name="Path 3477" d="M20.407,1.074H17.185V0H4.3V1.074H1.074A1.015,1.015,0,0,0,0,2.148V4.726A4.872,4.872,0,0,0,4.3,9.559v.107A6.46,6.46,0,0,0,9.344,16l-.752,2.256H6.122a1.032,1.032,0,0,0-.967.752L4.3,21.481H17.185l-.859-2.47a1.032,1.032,0,0,0-.967-.752h-2.47L12.137,16a6.46,6.46,0,0,0,5.048-6.337V9.559a4.872,4.872,0,0,0,4.3-4.833V2.148A1.015,1.015,0,0,0,20.407,1.074ZM4.3,7.411A2.868,2.868,0,0,1,2.148,4.726v-1.5H4.3Zm8.592,3.33L10.74,9.559,8.592,10.74l.537-2.148L7.518,6.444H9.774L10.74,4.3l.967,2.148h2.256L12.352,8.592Zm6.444-6.015a2.771,2.771,0,0,1-2.148,2.685V3.222h2.148Z" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

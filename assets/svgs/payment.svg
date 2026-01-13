@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22.609" height="16.957" viewBox="0 0 22.609 16.957">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_open-credit-card" data-name="Icon open-credit-card" d="M.707,0A.7.7,0,0,0,0,.707v2.12H22.609V.707A.7.7,0,0,0,21.9,0ZM0,5.652v10.6a.7.7,0,0,0,.707.707H21.9a.7.7,0,0,0,.707-.707V5.652ZM2.826,11.3H5.652V14.13H2.826Zm5.652,0H11.3V14.13H8.478Z" fill="url(#linear-gradient)"/>
+</svg>

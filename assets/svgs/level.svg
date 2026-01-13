@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="13.751" height="14.508" viewBox="0 0 13.751 14.508">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_awesome-user-graduate" data-name="Icon awesome-user-graduate" d="M9.8,9.083l-2.928,2.7-2.928-2.7A3.952,3.952,0,0,0,0,12.874v.272a1.42,1.42,0,0,0,1.473,1.36h10.8a1.42,1.42,0,0,0,1.473-1.36v-.272A3.952,3.952,0,0,0,9.8,9.083ZM.417,2.26l.2.043V3.957A.631.631,0,0,0,.586,5.091L.107,6.856a.3.3,0,0,0,.233.4H1.624a.3.3,0,0,0,.233-.4L1.378,5.091a.631.631,0,0,0-.028-1.133V2.467l2.026.451a3.379,3.379,0,0,0-.43,1.615A3.787,3.787,0,0,0,6.875,8.159,3.787,3.787,0,0,0,10.8,4.532a3.344,3.344,0,0,0-.43-1.615L13.33,2.26a.447.447,0,0,0,0-.893L7.486.064a2.85,2.85,0,0,0-1.219,0l-5.85,1.3a.449.449,0,0,0,0,.9Z" transform="translate(0 0.002)" fill="url(#linear-gradient)"/>
+</svg>

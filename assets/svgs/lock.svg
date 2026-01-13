@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="41.781" height="54.883" viewBox="0 0 41.781 54.883">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1.105" y1="0.449" x2="0.216" y2="1.031" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_ionic-ios-lock" data-name="Icon ionic-ios-lock" d="M43.309,22.373H40.175V16.212A12.729,12.729,0,0,0,27.81,3.376a12.638,12.638,0,0,0-12.7,12.665v6.333H11.973A5.266,5.266,0,0,0,6.75,27.65V52.98a5.266,5.266,0,0,0,5.223,5.277H43.309a5.266,5.266,0,0,0,5.223-5.277V27.65A5.266,5.266,0,0,0,43.309,22.373ZM29.469,38.838v9.077a1.884,1.884,0,0,1-1.737,1.9,1.839,1.839,0,0,1-1.919-1.847V38.838a4.178,4.178,0,1,1,3.656,0Zm7.051-16.465H18.762V16.041a8.941,8.941,0,0,1,2.611-6.333,8.762,8.762,0,0,1,12.534,0,8.941,8.941,0,0,1,2.611,6.333Z" transform="translate(-6.75 -3.374)" fill="url(#linear-gradient)"/>
+</svg>

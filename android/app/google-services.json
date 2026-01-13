@@ -1,0 +1,125 @@
+{
+  "project_info": {
+    "project_number": "104681094193",
+    "firebase_url": "https://prottoy-16bf0.firebaseio.com",
+    "project_id": "prottoy-16bf0",
+    "storage_bucket": "prottoy-16bf0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104681094193:android:b3ec51dfbd5fc2c8f52910",
+        "android_client_info": {
+          "package_name": "bd.com.prottoy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "104681094193-1ahl82cl42trce3cfj3raghn6o4bq9qv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "bd.com.prottoy",
+            "certificate_hash": "e167453fa5ce01419e84f60db79940237345c615"
+          }
+        },
+        {
+          "client_id": "104681094193-r7aehkstvtij5j0dl2bfgh1i7p93nvtv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "bd.com.prottoy",
+            "certificate_hash": "d0e1a1179ed8b584dc5c154acc785db8852761a3"
+          }
+        },
+        {
+          "client_id": "104681094193-jbbo2hakvasris4320dlb9dutpcsjfu4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "bd.com.prottoy",
+            "certificate_hash": "97098d99e9b7228c7d19599b87f71e02ff202e96"
+          }
+        },
+        {
+          "client_id": "104681094193-640mm2b0r1hit3s75v36gvl2vfhcpti4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "bd.com.prottoy",
+            "certificate_hash": "48383d191e39ab26dd589ac78d7a96649d0667c3"
+          }
+        },
+        {
+          "client_id": "104681094193-pf9vnr4rmf08v7kqi25i5480kvg2l6gp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "bd.com.prottoy",
+            "certificate_hash": "4de2cb2f2436df52cef476a35802f09313f0f38f"
+          }
+        },
+        {
+          "client_id": "104681094193-4nohu2t8igu24pgt3ekq3nlqkc1bvmue.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxDpwsKhUKEstGcnFDt17V5D05bef9gS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "104681094193-4nohu2t8igu24pgt3ekq3nlqkc1bvmue.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104681094193:android:bd5b61316670f2a4f52910",
+        "android_client_info": {
+          "package_name": "com.prottoy.education"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "104681094193-c53n8u0i4nk6a5b0it3mhnrq3i8avi68.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.prottoy.education",
+            "certificate_hash": "4de2cb2f2436df52cef476a35802f09313f0f38f"
+          }
+        },
+        {
+          "client_id": "104681094193-uu94etg3lvm55ugvsaivivem7ake7fep.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.prottoy.education",
+            "certificate_hash": "48383d191e39ab26dd589ac78d7a96649d0667c3"
+          }
+        },
+        {
+          "client_id": "104681094193-4nohu2t8igu24pgt3ekq3nlqkc1bvmue.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxDpwsKhUKEstGcnFDt17V5D05bef9gS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "104681094193-4nohu2t8igu24pgt3ekq3nlqkc1bvmue.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

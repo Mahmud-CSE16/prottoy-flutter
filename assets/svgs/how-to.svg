@@ -1,0 +1,23 @@
+<svg id="question" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50" height="50" viewBox="0 0 50 50">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_2385" data-name="Group 2385" transform="translate(22.5 35)">
+    <g id="Group_2384" data-name="Group 2384">
+      <rect id="Rectangle_767" data-name="Rectangle 767" width="5" height="5" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+  <g id="Group_2387" data-name="Group 2387" transform="translate(0)">
+    <g id="Group_2386" data-name="Group 2386">
+      <path id="Path_5358" data-name="Path 5358" d="M25,0A25,25,0,1,0,50,25,25,25,0,0,0,25,0Zm0,45.475A20.475,20.475,0,1,1,45.475,25,20.475,20.475,0,0,1,25,45.475Z" transform="translate(0)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+  <g id="Group_2389" data-name="Group 2389" transform="translate(15 9.951)">
+    <g id="Group_2388" data-name="Group 2388">
+      <path id="Path_5359" data-name="Path 5359" d="M147.724,92.591A10,10,0,0,0,128,94.967h5a5.018,5.018,0,1,1,10,.85,5.2,5.2,0,0,1-5.275,4.15,2.225,2.225,0,0,0-2.225,2.225h0v5.275h5v-2.85A10,10,0,0,0,147.724,92.591Z" transform="translate(-127.999 -84.918)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>

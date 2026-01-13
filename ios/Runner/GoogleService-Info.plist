@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>104681094193-p9pco2hq3riu7olofgs2jc800fha3iaa.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.104681094193-p9pco2hq3riu7olofgs2jc800fha3iaa</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>104681094193-640mm2b0r1hit3s75v36gvl2vfhcpti4.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCn6zcT6SSSDNHQ5t2Ix-Ovc3wDrlPXvY4</string>
+	<key>GCM_SENDER_ID</key>
+	<string>104681094193</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>bd.com.prottoy</string>
+	<key>PROJECT_ID</key>
+	<string>prottoy-16bf0</string>
+	<key>STORAGE_BUCKET</key>
+	<string>prottoy-16bf0.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:104681094193:ios:becfb208801c84caf52910</string>
+	<key>DATABASE_URL</key>
+	<string>https://prottoy-16bf0.firebaseio.com</string>
+</dict>
+</plist>

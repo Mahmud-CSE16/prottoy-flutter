@@ -1,0 +1,7 @@
+keaystore.jks
+password: prottoyisourdream
+
+key:
+
+Alias:Prottoy
+Password:prottoy

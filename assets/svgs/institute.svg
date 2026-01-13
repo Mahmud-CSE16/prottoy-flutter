@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18.133" height="19.764" viewBox="0 0 18.133 19.764">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <g id="school" transform="translate(-15 0)">
+    <g id="Group_1639" data-name="Group 1639" transform="translate(23.694 0)">
+      <g id="Group_1638" data-name="Group 1638" transform="translate(0 0)">
+        <path id="Path_3719" data-name="Path 3719" d="M205.6,2.1l-.572-.751L205.6.6a.371.371,0,0,0-.3-.6h-2.929A.377.377,0,0,0,202,.37v3.3h.744V2.7h2.564a.373.373,0,0,0,.3-.6Z" transform="translate(-202 0)" fill="url(#linear-gradient)"/>
+      </g>
+    </g>
+    <g id="Group_1641" data-name="Group 1641" transform="translate(15 11.716)">
+      <g id="Group_1640" data-name="Group 1640" transform="translate(0)">
+        <path id="Path_3720" data-name="Path 3720" d="M15.552,252a.549.549,0,0,0-.552.546v7.265h4.7V252Zm1.215,5.765a.372.372,0,1,1-.744,0v-.8a.372.372,0,1,1,.744,0Zm0-3.113a.372.372,0,0,1-.744,0v-.8a.372.372,0,0,1,.744,0Zm1.906,3.113a.372.372,0,1,1-.744,0v-.8a.372.372,0,1,1,.744,0Zm0-3.113a.372.372,0,0,1-.744,0v-.8a.372.372,0,0,1,.744,0Z" transform="translate(-15 -252)" fill="url(#linear-gradient)"/>
+      </g>
+    </g>
+    <g id="Group_1643" data-name="Group 1643" transform="translate(20.44 6.532)">
+      <g id="Group_1642" data-name="Group 1642">
+        <path id="Path_3721" data-name="Path 3721" d="M135.567,140.5,132,143.534V153.5h1.627v-3.874a.349.349,0,0,1,.34-.358h3.216a.341.341,0,0,1,.35.333c0,.008,0,.017,0,.025V153.5h1.581v-9.965Zm1.616,6.672h-3.218a.372.372,0,1,1,0-.744h3.218a.372.372,0,1,1,0,.744Z" transform="translate(-132 -140.5)" fill="url(#linear-gradient)"/>
+      </g>
+    </g>
+    <g id="Group_1645" data-name="Group 1645" transform="translate(28.297 11.716)">
+      <g id="Group_1644" data-name="Group 1644">
+        <path id="Path_3722" data-name="Path 3722" d="M305.291,252H301v7.811h4.835v-7.258A.549.549,0,0,0,305.291,252Zm-2.385,5.765a.372.372,0,0,1-.744,0v-.8a.372.372,0,0,1,.744,0Zm0-3.113a.372.372,0,0,1-.744,0v-.8a.372.372,0,1,1,.744,0Zm1.86,3.113a.372.372,0,0,1-.744,0v-.8a.372.372,0,1,1,.744,0Zm0-3.113a.372.372,0,1,1-.744,0v-.8a.372.372,0,1,1,.744,0Z" transform="translate(-301 -252)" fill="url(#linear-gradient)"/>
+      </g>
+    </g>
+    <g id="Group_1647" data-name="Group 1647" transform="translate(18.702 4.177)">
+      <g id="Group_1646" data-name="Group 1646">
+        <path id="Path_3723" data-name="Path 3723" d="M99.94,89.836l-5.323,4.557.673.783L99.7,91.419a.372.372,0,0,1,.483,0l4.39,3.758.688-.786Z" transform="translate(-94.617 -89.836)" fill="url(#linear-gradient)"/>
+      </g>
+    </g>
+    <g id="Group_1649" data-name="Group 1649" transform="translate(22.771 15.916)">
+      <g id="Group_1648" data-name="Group 1648" transform="translate(0 0)">
+        <rect id="Rectangle_645" data-name="Rectangle 645" width="2" height="4" transform="translate(0.295 -0.152)" fill="url(#linear-gradient)"/>
+      </g>
+    </g>
+  </g>
+</svg>

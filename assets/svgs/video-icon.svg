@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="12.571" height="10.285" viewBox="0 0 12.571 10.285">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#47b6db"/>
+      <stop offset="1" stop-color="#1a399f"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_material-ondemand-video" data-name="Icon material-ondemand-video" d="M12.928,4.5H2.643A1.139,1.139,0,0,0,1.5,5.643V12.5a1.142,1.142,0,0,0,1.143,1.143H5.5v1.143h4.571V13.642h2.857A1.141,1.141,0,0,0,14.065,12.5l.006-6.857A1.142,1.142,0,0,0,12.928,4.5Zm0,8H2.643V5.643H12.928ZM10.071,9.071l-4,2.286V6.786Z" transform="translate(-1.5 -4.5)" fill="url(#linear-gradient)"/>
+</svg>

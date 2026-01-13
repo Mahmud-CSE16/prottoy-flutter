@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="15.454" height="14.567" viewBox="0 0 15.454 14.567">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.896" y1="1.437" x2="-0.136" y2="-0.186" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_awesome-place-of-worship" data-name="Icon awesome-place-of-worship" d="M14.986,10.429,12.363,9.1v5.463h2.7a.425.425,0,0,0,.386-.455V11.266a.927.927,0,0,0-.468-.837ZM0,11.266v2.846a.425.425,0,0,0,.386.455h2.7V9.1L.468,10.429A.927.927,0,0,0,0,11.266ZM11.215,7.019l-1.17-.827V2.92a1,1,0,0,0-.227-.644L8,.134a.346.346,0,0,0-.546,0L5.635,2.276a1,1,0,0,0-.226.644V6.191l-1.17.827a.954.954,0,0,0-.375.781v6.768H6.182V11.836a1.7,1.7,0,0,1,1.545-1.821,1.7,1.7,0,0,1,1.545,1.821v2.731h2.318V7.8a.954.954,0,0,0-.375-.781Z" transform="translate(0 0)" fill="url(#linear-gradient)"/>
+</svg>

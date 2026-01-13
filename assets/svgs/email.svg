@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="19.314" height="15.451" viewBox="0 0 19.314 15.451">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_material-email" data-name="Icon material-email" d="M20.383,6H4.931A1.929,1.929,0,0,0,3.01,7.931L3,19.52a1.937,1.937,0,0,0,1.931,1.931H20.383a1.937,1.937,0,0,0,1.931-1.931V7.931A1.937,1.937,0,0,0,20.383,6Zm0,3.863-7.726,4.828L4.931,9.863V7.931l7.726,4.828,7.726-4.828Z" transform="translate(-3 -6)" fill="url(#linear-gradient)"/>
+</svg>

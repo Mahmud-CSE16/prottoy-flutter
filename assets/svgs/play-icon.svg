@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="14.021" height="13" viewBox="0 0 14.021 13">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_2383" data-name="Group 2383" transform="translate(10155 11250)">
+    <rect id="Rectangle_766" data-name="Rectangle 766" width="14" height="13" transform="translate(-10155 -11250)" fill="none"/>
+    <path id="Icon_awesome-play" data-name="Icon awesome-play" d="M10.462,5.294,1.785.164A1.177,1.177,0,0,0,0,1.182V11.439a1.182,1.182,0,0,0,1.785,1.018L10.462,7.33a1.182,1.182,0,0,0,0-2.036Z" transform="translate(-10152.021 -11249.813)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="14.876" height="18.13" viewBox="0 0 14.876 18.13">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1.688" y1="0.928" x2="0.114" y2="0.916" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_material-notifications" data-name="Icon material-notifications" d="M13.438,21.88A1.865,1.865,0,0,0,15.3,20.02H11.578A1.859,1.859,0,0,0,13.438,21.88ZM19.016,16.3V11.653c0-2.854-1.525-5.244-4.184-5.876V5.145a1.395,1.395,0,0,0-2.789,0v.632c-2.668.632-4.184,3.012-4.184,5.876V16.3L6,18.161v.93H20.876v-.93Z" transform="translate(-6 -3.75)" fill="url(#linear-gradient)"/>
+</svg>

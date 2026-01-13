@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50" height="50" viewBox="0 0 50 50">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <g id="credit-card" transform="translate(-16 -8)">
+    <path id="Path_5350" data-name="Path 5350" d="M127.5,464h-6.667a.807.807,0,1,0,0,1.613H127.5a.807.807,0,1,0,0-1.613Z" transform="translate(-93.167 -410.032)" fill="url(#linear-gradient)"/>
+    <path id="Path_5351" data-name="Path 5351" d="M63.083,23.323H46v-12.5A2.874,2.874,0,0,0,43.083,8H18.917A2.874,2.874,0,0,0,16,10.823V55.177A2.874,2.874,0,0,0,18.917,58H43.083A2.874,2.874,0,0,0,46,55.177V43.484H63.083A2.874,2.874,0,0,0,66,40.661V26.145a2.874,2.874,0,0,0-2.917-2.823ZM34.932,9.613l-.417,1.613H27.484l-.417-1.613Zm9.4,45.565a1.231,1.231,0,0,1-1.25,1.21H18.917a1.231,1.231,0,0,1-1.25-1.21V10.823a1.231,1.231,0,0,1,1.25-1.21h6.432l.676,2.615a.829.829,0,0,0,.808.611h8.333a.829.829,0,0,0,.808-.611l.676-2.615h6.432a1.231,1.231,0,0,1,1.25,1.21ZM46,35.419h2.5v3.226H46Zm18.333,5.242a1.231,1.231,0,0,1-1.25,1.21H46V40.258h3.333a.82.82,0,0,0,.833-.806V34.613a.82.82,0,0,0-.833-.806H46V31.387H64.333Zm0-10.887H46V28.161H64.333Zm0-3.226H46V24.935H63.083a1.231,1.231,0,0,1,1.25,1.21Z" fill="url(#linear-gradient)"/>
+    <path id="Path_5352" data-name="Path 5352" d="M384.333,264h-7.5a.807.807,0,1,0,0,1.613h7.5a.807.807,0,1,0,0-1.613Z" transform="translate(-322.5 -230.194)" fill="url(#linear-gradient)"/>
+    <path id="Path_5353" data-name="Path 5353" d="M384.333,288h-7.5a.807.807,0,1,0,0,1.613h7.5a.807.807,0,1,0,0-1.613Z" transform="translate(-322.5 -251.774)" fill="url(#linear-gradient)"/>
+    <path id="Path_5354" data-name="Path 5354" d="M420.167,312h-3.333a.807.807,0,1,0,0,1.613h3.333a.807.807,0,1,0,0-1.613Z" transform="translate(-358.333 -273.355)" fill="url(#linear-gradient)"/>
+    <path id="Path_5355" data-name="Path 5355" d="M74,160a9.683,9.683,0,1,0,10,9.677A9.843,9.843,0,0,0,74,160Zm0,17.742a8.069,8.069,0,1,1,8.333-8.065A8.2,8.2,0,0,1,74,177.742Z" transform="translate(-43 -136.677)" fill="url(#linear-gradient)"/>
+    <path id="Path_5356" data-name="Path 5356" d="M121.41,224.236l-5.322,5.151-2.755-2a.852.852,0,0,0-1.167.161.789.789,0,0,0,.167,1.129l3.333,2.419a.854.854,0,0,0,1.089-.075l5.833-5.645a.788.788,0,0,0,0-1.141A.853.853,0,0,0,121.41,224.236Z" transform="translate(-86 -194.226)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

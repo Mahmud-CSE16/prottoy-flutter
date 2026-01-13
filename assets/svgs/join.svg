@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="15.454" height="16.419" viewBox="0 0 15.454 16.419">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_awesome-calendar-check" data-name="Icon awesome-calendar-check" d="M15.04,5.131H.414A.4.4,0,0,1,0,4.746V3.592A1.6,1.6,0,0,1,1.656,2.052H3.312V.385A.4.4,0,0,1,3.726,0h1.38a.4.4,0,0,1,.414.385V2.052H9.935V.385A.4.4,0,0,1,10.349,0h1.38a.4.4,0,0,1,.414.385V2.052H13.8a1.6,1.6,0,0,1,1.656,1.539V4.746A.4.4,0,0,1,15.04,5.131ZM.414,6.157H15.04a.4.4,0,0,1,.414.385V14.88A1.6,1.6,0,0,1,13.8,16.419H1.656A1.6,1.6,0,0,1,0,14.88V6.542A.4.4,0,0,1,.414,6.157Zm11.5,3.077-.972-.911a.436.436,0,0,0-.585,0L6.7,11.694,5.11,10.208a.436.436,0,0,0-.585,0l-.98.9a.366.366,0,0,0,0,.544l2.849,2.67a.436.436,0,0,0,.585,0l4.931-4.547a.366.366,0,0,0,0-.544Z" fill="url(#linear-gradient)"/>
+</svg>

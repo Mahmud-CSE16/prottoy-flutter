@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="12.672" height="16.896" viewBox="0 0 12.672 16.896">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1.886" y1="0.5" x2="-0.256" y2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_awesome-bookmark" data-name="Icon awesome-bookmark" d="M0,16.9V1.584A1.584,1.584,0,0,1,1.584,0h9.5a1.584,1.584,0,0,1,1.584,1.584V16.9L6.336,13.2Z" fill="url(#linear-gradient)"/>
+</svg>

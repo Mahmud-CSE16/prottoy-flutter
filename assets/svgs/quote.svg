@@ -1,0 +1,10 @@
+<svg id="Icon_ionic-ios-quote" data-name="Icon ionic-ios-quote" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="17.487" height="17.493" viewBox="0 0 17.487 17.493">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <path id="Path_3724" data-name="Path 3724" d="M8.444,24.243H12a2.631,2.631,0,0,0,2.623-2.623V14.625A2.631,2.631,0,0,0,12,12H9.881a.44.44,0,0,1-.437-.47,6.666,6.666,0,0,1,1.71-4.049.437.437,0,0,0-.322-.732H8.652a.425.425,0,0,0-.344.169A8.452,8.452,0,0,0,6.75,12.051V22.543a1.656,1.656,0,0,0,1.694,1.7Z" transform="translate(2.868 -6.75)" fill="url(#linear-gradient)"/>
+  <path id="Path_3725" data-name="Path 3725" d="M20.819,24.243h3.552a2.631,2.631,0,0,0,2.623-2.623V14.625A2.631,2.631,0,0,0,24.371,12H22.256a.44.44,0,0,1-.437-.47,6.666,6.666,0,0,1,1.71-4.049.437.437,0,0,0-.322-.732h-2.18a.425.425,0,0,0-.344.169,8.452,8.452,0,0,0-1.557,5.131V22.543a1.656,1.656,0,0,0,1.694,1.7Z" transform="translate(-19.125 -6.75)" fill="url(#linear-gradient)"/>
+</svg>

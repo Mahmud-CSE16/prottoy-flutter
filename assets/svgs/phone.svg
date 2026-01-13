@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18.428" height="18.428" viewBox="0 0 18.428 18.428">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#75cbbf"/>
+      <stop offset="1" stop-color="#075e54"/>
+    </linearGradient>
+  </defs>
+  <g id="phone-call_1_" data-name="phone-call (1)" transform="translate(0 0)">
+    <g id="Group_781" data-name="Group 781" transform="translate(0 0)">
+      <path id="Path_3260" data-name="Path 3260" d="M15.728,2.7a9.214,9.214,0,1,0,2.7,6.514A9.214,9.214,0,0,0,15.728,2.7ZM13.954,12.834h0v0l-.467.464a2.457,2.457,0,0,1-2.319.663A8.164,8.164,0,0,1,8.8,12.9a10.955,10.955,0,0,1-1.87-1.508,11.039,11.039,0,0,1-1.4-1.7,8.6,8.6,0,0,1-1.05-2.125,2.457,2.457,0,0,1,.614-2.509l.547-.547a.39.39,0,0,1,.552,0h0L7.917,6.239a.39.39,0,0,1,0,.552h0L6.9,7.8A.826.826,0,0,0,6.818,8.88,11.853,11.853,0,0,0,8.031,10.3a11.78,11.78,0,0,0,1.6,1.342.832.832,0,0,0,1.063-.092l.98-1a.39.39,0,0,1,.552,0h0l1.729,1.732A.39.39,0,0,1,13.954,12.834Z" transform="translate(0 0)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>
